@@ -1,4 +1,9 @@
-1. Abre el programa y clicka en la flecha verde para actualizar los scripts. Por ahora, esto es manual.
+1. Recomendado instalar Chocolatey. Te instalará dependencias para winsys y podrás instalar paquetes extra.
+
+Si tienes Windows superior al 7 ya tendrás las dependencias instaladas.
+Si te sigue siguen dando errores los scripts ejecuta como admin 023.EnableScripts.reg de windowscripts.
+
+Si tienes Windows 7 inferior al 8 tendrás que instalar WMF 4.0 y posiblemente Windows Framework 4.0.
 
 2. Instalar o ejecutar las apps que quieras.
 

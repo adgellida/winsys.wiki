@@ -1,4 +1,9 @@
-1. Open program and click on green arrow to update all scripts. By now this is manual.
+1. Recommended to install Chocolatey. It will install dependencies for winsys and you can install extra packages.
+
+If you have Windows greater than 7 you will already have the dependencies installed.
+If it follows you continue to give errors the scripts run as admin 023.EnableScripts.reg from windowscripts.
+
+If you have Windows 7 lower than 8 you will have to install WMF 4.0 and possibly Windows Framework 4.0.
 
 2. Install or run the apps you want.
 
